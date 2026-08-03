@@ -1,0 +1,29 @@
+*.pth
+
+
+/work_dirs/
+/vis_output/
+/vis_2d_monocular/
+/detectdedistvis/
+# Ignore local AI workspace notes / artifacts
+/ai/
+__pycache__/
+*.pyc
+core.*
+/data/
+/baiduGT/
+/mydistvis_oldtct/
+
+# Local visualization scratch scripts
+/tools/1217_vis_1.py
+/tools/1217_vis_2.py
+
+# Ignore local Claude config
+.claude/
+/vis_output
+
+# Local compiled extension artifacts
+/projects/mmdet3d_plugin/ops/build/
+/projects/mmdet3d_plugin/ops/*.egg-info/
+/projects/mmdet3d_plugin/ops/*.so
+/projects/mmdet3d_plugin/ops/*.o
